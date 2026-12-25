@@ -495,6 +495,15 @@ section{scroll-margin-top:78px}
 .enquiry-foot{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:18px}.enquiry-note{color:rgba(246,241,231,.48);font-size:.7rem}.enquiry .btn{font-family:var(--sans)}
 @media(max-width:680px){.enquiry{padding:20px 16px}.enquiry-head{display:block}.enquiry-head p{margin-top:8px}.enquiry-grid{grid-template-columns:1fr}.enquiry-field.wide{grid-column:auto}.enquiry-foot{align-items:flex-start;flex-direction:column}.enquiry .btn{width:100%;justify-content:center}}
 @media(prefers-reduced-motion:reduce){.now-nav-dot::after{animation:none;opacity:0}}
+.christmas{background:var(--green-d);color:var(--cream);padding:clamp(40px,7vw,88px) 0}
+.christmas .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);align-items:center;gap:clamp(24px,6vw,76px);max-width:980px}
+.christmas h2{font-family:var(--serif);font-size:clamp(2rem,4.5vw,3.5rem);line-height:1.08;margin:0 0 18px}
+.christmas p{max-width:42ch;line-height:1.65;margin:0}
+.christmas img{display:block;width:100%;height:auto;border:1px solid var(--gold);border-radius:8px}
+@media(max-width:680px){
+  .christmas .wrap{grid-template-columns:minmax(0,1fr)}
+  .christmas img{max-width:420px;justify-self:center}
+}
 </style>
 <link rel="stylesheet" href="hero-mockup.css">
 <link rel="stylesheet" href="hero-refinements.css">
@@ -600,6 +609,16 @@ section{scroll-margin-top:78px}
 <a class="discovery-path" href="#watch"><span class="discovery-path-top"><span class="discovery-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m9 5 11 7-11 7Z"/></svg></span><span class="discovery-path-label">03 / The journey</span></span><h4>Watch it unfold</h4><p>Farm days, decisions, and lessons, in my own words.</p><span class="discovery-path-link">Watch the journey <span aria-hidden="true">&rarr;</span></span></a>
 </div></div>
 </div></section>
+
+<section class="christmas" aria-labelledby="christmas-heading">
+  <div class="wrap">
+    <div>
+      <h2 id="christmas-heading">A Christmas greeting from Afrifama</h2>
+      <p>To the farmers, partners, and everyone who&rsquo;s followed the Afrifama journey this year, thank you for being part of it. Heri ya Krismasi!</p>
+    </div>
+    <img src="images/afrifama-christmas.png" width="1122" height="1402" loading="lazy" decoding="async" alt="Afrifama. Empowering Farmers, Building Livelihoods. Merry Christmas. May your homes be filled with laughter, your tables with abundance and your hearts with hope.">
+  </div>
+</section>
 
 <section class="meet" id="meet"><div class="wrap grid rv">
 <div class="ph"><img src="images/meet.jpg" alt="Njuguna Hilary at work"></div>
