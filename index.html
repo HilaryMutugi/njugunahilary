@@ -495,10 +495,11 @@ section{scroll-margin-top:78px}
 .enquiry-foot{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:18px}.enquiry-note{color:rgba(246,241,231,.48);font-size:.7rem}.enquiry .btn{font-family:var(--sans)}
 @media(max-width:680px){.enquiry{padding:20px 16px}.enquiry-head{display:block}.enquiry-head p{margin-top:8px}.enquiry-grid{grid-template-columns:1fr}.enquiry-field.wide{grid-column:auto}.enquiry-foot{align-items:flex-start;flex-direction:column}.enquiry .btn{width:100%;justify-content:center}}
 @media(prefers-reduced-motion:reduce){.now-nav-dot::after{animation:none;opacity:0}}
-.christmas{background:var(--green-d);color:var(--cream);padding:clamp(40px,7vw,88px) 0}
-.christmas .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);align-items:center;gap:clamp(24px,6vw,76px);max-width:980px}
-.christmas h2{font-family:var(--serif);font-size:clamp(2rem,4.5vw,3.5rem);line-height:1.08;margin:0 0 18px}
+.christmas{background:radial-gradient(ellipse at 72% 45%,#38513a,var(--green-d) 68%);color:var(--cream);padding:clamp(32px,5vw,60px) 0}
+.christmas .wrap{display:grid;grid-template-columns:minmax(0,1fr) clamp(250px,28vw,320px);align-items:center;gap:clamp(32px,5vw,68px);max-width:920px}
+.christmas h2{font-family:var(--serif);font-size:clamp(2rem,3.4vw,3rem);line-height:1.08;margin:0 0 16px}
 .christmas p{max-width:42ch;line-height:1.65;margin:0}
+.christmas .christmas-signoff{color:#f2ce83;font-family:var(--serif);font-size:1.18rem;font-style:italic;margin-top:18px}
 .christmas-card{position:relative;isolation:isolate;overflow:hidden;border-radius:8px}
 .christmas-card::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;background:linear-gradient(110deg,transparent 35%,rgba(255,222,142,.24) 50%,transparent 65%);transform:translateX(-100%)}
 @media(prefers-reduced-motion:no-preference){
@@ -509,7 +510,7 @@ section{scroll-margin-top:78px}
   to{transform:translateX(100%);opacity:0}
 }
 .christmas img{display:block;width:100%;height:auto;border:1px solid var(--gold);border-radius:8px}
-@media(max-width:680px){
+@media(max-width:720px){
   .christmas .wrap{grid-template-columns:minmax(0,1fr)}
   .christmas-card{position:relative;isolation:isolate;overflow:hidden;border-radius:8px}
 .christmas-card::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;background:linear-gradient(110deg,transparent 35%,rgba(255,222,142,.24) 50%,transparent 65%);transform:translateX(-100%)}
@@ -605,7 +606,8 @@ section{scroll-margin-top:78px}
   <div class="wrap">
     <div>
       <h2 id="christmas-heading">Merry Christmas!</h2>
-      <p>Thank you for following my journey this year, from the stories I share here to the work we&rsquo;re building at Afrifama. I hope you get some time to rest and be with the people you love. Heri ya Krismasi! &mdash; Hilary</p>
+      <p>Thank you for following my journey this year, from the stories I share here to the work we&rsquo;re building at Afrifama. I hope you get some time to rest and be with the people you love.</p>
+      <p class="christmas-signoff">Happy Holidays! &mdash; Hilary</p>
     </div>
     <div class="christmas-card"><img src="images/afrifama-christmas.png" width="1122" height="1402" loading="lazy" decoding="async" alt="Afrifama. Empowering Farmers, Building Livelihoods. Merry Christmas. May your homes be filled with laughter, your tables with abundance and your hearts with hope."></div>
   </div>
