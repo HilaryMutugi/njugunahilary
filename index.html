@@ -499,10 +499,28 @@ section{scroll-margin-top:78px}
 .christmas .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);align-items:center;gap:clamp(24px,6vw,76px);max-width:980px}
 .christmas h2{font-family:var(--serif);font-size:clamp(2rem,4.5vw,3.5rem);line-height:1.08;margin:0 0 18px}
 .christmas p{max-width:42ch;line-height:1.65;margin:0}
+.christmas-card{position:relative;isolation:isolate;overflow:hidden;border-radius:8px}
+.christmas-card::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;background:linear-gradient(110deg,transparent 35%,rgba(255,222,142,.24) 50%,transparent 65%);transform:translateX(-100%)}
+@media(prefers-reduced-motion:no-preference){
+  .christmas-card.in::after{animation:christmas-shimmer 2.4s .45s ease-out}
+}
+@keyframes christmas-shimmer{
+  15%,75%{opacity:1}
+  to{transform:translateX(100%);opacity:0}
+}
 .christmas img{display:block;width:100%;height:auto;border:1px solid var(--gold);border-radius:8px}
 @media(max-width:680px){
   .christmas .wrap{grid-template-columns:minmax(0,1fr)}
-  .christmas img{max-width:420px;justify-self:center}
+  .christmas-card{position:relative;isolation:isolate;overflow:hidden;border-radius:8px}
+.christmas-card::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;background:linear-gradient(110deg,transparent 35%,rgba(255,222,142,.24) 50%,transparent 65%);transform:translateX(-100%)}
+@media(prefers-reduced-motion:no-preference){
+  .christmas-card.in::after{animation:christmas-shimmer 2.4s .45s ease-out}
+}
+@keyframes christmas-shimmer{
+  15%,75%{opacity:1}
+  to{transform:translateX(100%);opacity:0}
+}
+.christmas-card{width:100%;max-width:420px;justify-self:center}
 }
 </style>
 <link rel="stylesheet" href="hero-mockup.css">
@@ -586,10 +604,10 @@ section{scroll-margin-top:78px}
 <section class="christmas" aria-labelledby="christmas-heading">
   <div class="wrap">
     <div>
-      <h2 id="christmas-heading">Merry Christmas from Afrifama!</h2>
-      <p>To the farmers, partners, and everyone who&rsquo;s followed the Afrifama journey this year, thank you for being part of it. Heri ya Krismasi!</p>
+      <h2 id="christmas-heading">Merry Christmas!</h2>
+      <p>Thank you for following my journey this year, from the stories I share here to the work we&rsquo;re building at Afrifama. I hope you get some time to rest and be with the people you love. Heri ya Krismasi! &mdash; Hilary</p>
     </div>
-    <img src="images/afrifama-christmas.png" width="1122" height="1402" loading="lazy" decoding="async" alt="Afrifama. Empowering Farmers, Building Livelihoods. Merry Christmas. May your homes be filled with laughter, your tables with abundance and your hearts with hope.">
+    <div class="christmas-card"><img src="images/afrifama-christmas.png" width="1122" height="1402" loading="lazy" decoding="async" alt="Afrifama. Empowering Farmers, Building Livelihoods. Merry Christmas. May your homes be filled with laughter, your tables with abundance and your hearts with hope."></div>
   </div>
 </section>
 
@@ -882,7 +900,7 @@ tb.forEach(function(b){b.onclick=function(){showChapter(b)}});
 
 /* ---- scroll reveal ---- */
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');if(e.target.id!=='field')io.unobserve(e.target)}})},{threshold:.12});
-document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+document.querySelectorAll('.rv, .christmas-card').forEach(function(e){io.observe(e)});
 var fld=document.getElementById('field');var proof=fld?fld.closest('.proofline'):null;var fio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){setTimeout(function(){fld.classList.add('go');if(proof)proof.classList.add('manifesto-on')},180);fio.unobserve(fld)}})},{threshold:.4});if(fld)fio.observe(fld);
 
 /* ---- active nav highlighting ---- */
